@@ -1,4 +1,4 @@
-﻿[package]
+[package]
 name = "irongate"
 version = "0.8.1" # Alter html_root_url in lib.rs also
 authors = ["Shaun Mangelsdorf <s.mangelsdorf@gmail.com>",
@@ -38,7 +38,7 @@ irongate_derive = { workspace = true, optional = true }
 
 anyhow = "1.0.5"
 base64 = "0.22"
-bincode = { version = "1.0", optional = true }
+bincode = { version = "3.0", optional = true }
 bytes = "1.0"
 cookie = "0.18"
 futures-util = "0.3.14"
