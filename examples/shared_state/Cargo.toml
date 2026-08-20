@@ -1,0 +1,9 @@
+﻿[package]
+name = "irongate_examples_shared_state"
+description = "An introduction to shared state across irongate handlers"
+version = "0.0.0"
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true

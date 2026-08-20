@@ -1,0 +1,10 @@
+﻿[package]
+name = "irongate_examples_hello_world_tls"
+description = "A Hello World example application for working with irongate and TLS."
+version = "0.0.0"
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate = { workspace = true, features = ["rustls"] }
+rustls-pemfile = "2.1"

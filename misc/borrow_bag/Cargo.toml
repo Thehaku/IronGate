@@ -1,0 +1,10 @@
+[package]
+name = "borrow-bag"
+version = "1.1.1" # Alter html_root_url in lib.rs also
+authors = ["Shaun Mangelsdorf <s.mangelsdorf@gmail.com>",
+           "Bradley Beddoes <bradleybeddoes@gmail.com>"]
+description = "A type-safe, heterogeneous collection with zero-cost add and borrow"
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+edition = "2015"

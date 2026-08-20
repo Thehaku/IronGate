@@ -1,0 +1,12 @@
+﻿[package]
+name = "irongate_examples_into_response_introduction"
+description = "An introduction to using the irongate web framework's `IntoResponse` trait."
+version = "0.0.0"
+authors = ["Nicolas Pochet <npochet@gmail.com>"]
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true
+serde = "1"
+serde_json = "1"

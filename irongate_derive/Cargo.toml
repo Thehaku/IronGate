@@ -1,0 +1,23 @@
+﻿[package]
+name = "irongate_derive"
+version = "0.8.1"
+authors = ["Bradley Beddoes <bradleybeddoes@gmail.com>",
+           "Colin Bankier",
+           "Dominic Meiser <git@msrd0.de>",
+           "Isaac Whitfield <iw@whitfin.io>",
+           "Judson Lester <nyarly@gmail.com>",
+           "Shaun Mangelsdorf <s.mangelsdorf@gmail.com>"]
+description = "Private implementation detail of the irongate framework"
+license.workspace = true
+homepage.workspace = true
+repository.workspace = true
+categories = ["web-programming::http-server"]
+keywords = ["http", "async", "web", "framework", "irongate"]
+edition = "2021"
+
+[dependencies]
+syn = "3.0.2"
+quote = "1.0.46"
+
+[lib]
+proc-macro = true

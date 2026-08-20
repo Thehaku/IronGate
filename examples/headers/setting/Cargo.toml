@@ -1,0 +1,10 @@
+﻿[package]
+name = "irongate_examples_headers_setting"
+description = "Setting a header value for a irongate web framework response"
+version = "0.0.0"
+authors = ["Eren Güven <erenguven0@gmail.com>"]
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true

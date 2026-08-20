@@ -1,0 +1,9 @@
+﻿[package]
+name = "irongate_examples_static_assets_introduction"
+description = "An example of serving static files with irongate"
+version = "0.0.0"
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true

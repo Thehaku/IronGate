@@ -1,0 +1,11 @@
+﻿[package]
+name = "irongate_examples_path_globs"
+description = "Shows how to match arbitrarily many path segments."
+version = "0.0.0"
+authors = ["Daniel Wagner-Hall <dawagner@gmail.com>"]
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true
+serde = { version = "1.0", features = ["derive"] }

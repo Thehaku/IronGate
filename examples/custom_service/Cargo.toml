@@ -1,0 +1,12 @@
+﻿[package]
+name = "irongate_examples_custom_service"
+description = "Using irongate in a pre-existing Hyper service"
+version = "0.0.0"
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true
+anyhow = "1.0"
+futures-util = "0.3.14"
+tokio = { version = "1.11.0", features = ["full"] }

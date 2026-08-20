@@ -1,0 +1,13 @@
+﻿[package]
+name = "irongate_examples_session_custom_data_type"
+description = "Storing and retrieving session data with a custom data type, in a type safe way, with the irongate web framework."
+version = "0.0.0"
+authors = ["Daniel Wagner-Hall <dawagner@gmail.com>"]
+publish = false
+edition = "2018"
+
+[dependencies]
+irongate.workspace = true
+
+serde = { version = "1.0", features = ["derive"] }
+time = { version = "0.3.0", features = ["formatting", "local-offset"] }
